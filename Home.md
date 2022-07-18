@@ -1,1 +1,1 @@
-### [Official Docs Here](https://docs.srendi.de/)
+# [Official Docs Here](https://docs.srendi.de/)
